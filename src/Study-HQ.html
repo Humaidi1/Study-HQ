@@ -7382,10 +7382,6 @@ Referenced in [[IBA-DU Sectional Cutoff Strategy]].
 
             {(mode === "signin" || (mode === "signup" && step === 1)) && (
               <>
-                <div className="flex items-center gap-3"><span className="flex-1 h-[3px] bg-black" /><span className="font-mono text-[11px] font-bold uppercase">or</span><span className="flex-1 h-[3px] bg-black" /></div>
-                <button type="button" data-testid="auth-google" onClick={() => auth.google()} className="w-full px-4 py-3 bg-white border-[3px] border-black font-grotesk font-bold text-sm shadow-[4px_4px_0px_0px_#000] flex items-center justify-center gap-3 cursor-pointer active:translate-x-[2px] active:translate-y-[2px] active:shadow-[2px_2px_0px_0px_#000]">
-                  <GoogleG /> Continue with Google
-                </button>
                 <button type="button" data-testid="auth-guest" onClick={() => auth.continueAsGuest()} className="w-full font-mono text-[11px] font-bold underline cursor-pointer text-black/70">Use without an account (this device only)</button>
               </>
             )}
